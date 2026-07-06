@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRIB</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>CRIB</h1>
+        <p>Turn any YouTube video into a knowledge brief.</p>
+    </header>
+
+    <section class="input-panel">
+
+        <input
+            type="text"
+            id="youtubeUrl"
+            placeholder="Paste YouTube URL..."
+        >
+
+        <button id="summarizeBtn">
+            Summarize
+        </button>
+
+    </section>
+
+    <section id="loading" class="hidden">
+        <p>Generating summary...</p>
+    </section>
+
+    <section id="results" class="hidden">
+
+        <div class="toolbar">
+            <button id="copyBtn">
+                Copy Summary
+            </button>
+
+            <button id="downloadBtn">
+                Download Markdown
+            </button>
+        </div>
+
+        <h2>Video ID</h2>
+        <div id="videoId"></div>
+
+        <h2>Summary</h2>
+        <pre id="summary"></pre>
+
+        <details>
+            <summary>Show Transcript</summary>
+
+            <pre id="transcript"></pre>
+        </details>
+
+    </section>
+
+    <section id="errorBox" class="hidden"></section>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
